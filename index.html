@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Сайт-визитка Радмира Хатмиева — студента и начинающего DevOps-инженера: CI/CD, GitHub Actions, Linux/VPS, Flutter/Dart.">
+  <meta name="theme-color" content="#070b11">
+  <meta name="color-scheme" content="dark">
+  <title>Радмир Хатмиев — студент и DevOps-энтузиаст</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Радмир Хатмиев — на главную">
+        <span class="brand-mark" aria-hidden="true">РХ</span>
+        <span class="brand-text">radmir<span class="brand-accent">.dev</span></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#home">Главная</a></li>
+          <li><a class="nav-link" href="#about">О себе</a></li>
+          <li><a class="nav-link" href="#skills">Навыки</a></li>
+          <li><a class="nav-link" href="#projects">Проекты</a></li>
+          <li><a class="nav-link" href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Главное ===== -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Открыт к стажировке · DevOps
+          </p>
+          <p class="hero-kicker">Привет, меня зовут</p>
+          <h1 id="hero-title">Хатмиев <span class="gradient-text">Радмир</span></h1>
+          <p class="hero-role">Студент-разработчик, увлечённый DevOps</p>
+          <p class="hero-lead">
+            Собираю CI/CD-пайплайны на GitHub Actions, настраиваю Linux/VPS и разрабатываю
+            приложения на Flutter/Dart. Ищу стажировку, где смогу учиться у опытной команды
+            и применять знания на реальных задачах.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#contacts">
+              Связаться со мной
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5v14M19 12l-7 7-7-7"/>
+              </svg>
+            </a>
+            <a class="btn btn--ghost" href="https://github.com/satanasalad" target="_blank" rel="noopener noreferrer">
+              Профиль на GitHub
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7M7 7h10v10"/>
+              </svg>
+              <span class="visually-hidden">(откроется в новой вкладке)</span>
+            </a>
+          </div>
+
+          <dl class="hero-facts" aria-label="Коротко обо мне">
+            <div class="fact">
+              <dt>Курс</dt>
+              <dd>3-й курс</dd>
+            </div>
+            <div class="fact">
+              <dt>Выпуск</dt>
+              <dd>2027 год</dd>
+            </div>
+            <div class="fact">
+              <dt>Город</dt>
+              <dd>Уфа</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-card">
+          <article class="profile-card" aria-label="Карточка профиля">
+            <div class="window-bar" aria-hidden="true">
+              <span class="window-dots"><span></span><span></span><span></span></span>
+              <span class="window-title">radmir@devops: ~</span>
+            </div>
+
+            <div class="profile-body">
+              <div class="avatar-wrap">
+                <img class="avatar" src="images/avatar.png" alt="Аватар Радмира Хатмиева на GitHub" width="420" height="420">
+                <span class="avatar-badge" aria-hidden="true"></span>
+              </div>
+
+              <p class="profile-name">Радмир Хатмиев</p>
+              <p class="profile-role">student · devops · flutter</p>
+
+              <ul class="tag-list" aria-label="Ключевые технологии">
+                <li>GitHub Actions</li>
+                <li>Linux / VPS</li>
+                <li>Flutter</li>
+              </ul>
+
+              <div class="terminal" role="group" aria-label="Краткая информация в виде терминала">
+                <p class="terminal-line">
+                  <span class="term-prompt" aria-hidden="true">$</span>
+                  <span class="term-cmd">whoami</span>
+                </p>
+                <p class="term-out">3-й курс · IT · Уфа</p>
+
+                <p class="terminal-line">
+                  <span class="term-prompt" aria-hidden="true">$</span>
+                  <span class="term-cmd">cat focus.txt</span>
+                </p>
+                <p class="term-out">CI/CD · Docker · Linux · сети</p>
+
+                <p class="terminal-line">
+                  <span class="term-prompt" aria-hidden="true">$</span>
+                  <span class="term-cmd">status --internship</span>
+                </p>
+                <p class="term-out term-ok">● open to offers</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== О себе ===== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker"><span class="section-num">01</span> О себе</p>
+          <h2 class="section-title" id="about-title">Учусь, автоматизирую, расту</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              Я студент третьего курса колледжа по направлению «Компьютерные системы и
+              программирование»: учусь с 2023 года и выпускаюсь в 2027-м. Параллельно с учёбой
+              самостоятельно осваиваю <strong>DevOps-практики</strong> — от CI/CD и контейнеризации
+              до сетевых протоколов.
+            </p>
+            <p>
+              Мне нравится автоматизировать рутину: например, я спроектировал пайплайн, который
+              собирает Flutter-приложение для iOS и доставляет его в <strong>TestFlight</strong>
+              через <strong>GitHub Actions</strong> — без физического Mac. В работе использую Git,
+              командную строку и ИИ-ассистентов, а ещё люблю, когда инфраструктура понятна и
+              предсказуема. Сейчас ищу стажировку в DevOps-направлении, чтобы учиться у опытной
+              команды и применять знания на реальных задачах.
+            </p>
+          </div>
+
+          <div class="info-card">
+            <h3 class="info-title">Карточка студента</h3>
+            <dl class="info-list">
+              <div>
+                <dt>Образование</dt>
+                <dd>Колледж, 3-й курс</dd>
+              </div>
+              <div>
+                <dt>Специальность</dt>
+                <dd>Компьютерные системы и программирование</dd>
+              </div>
+              <div>
+                <dt>Период учёбы</dt>
+                <dd>2023 — 2027</dd>
+              </div>
+              <div>
+                <dt>Фокус</dt>
+                <dd>DevOps, CI/CD, Linux</dd>
+              </div>
+              <div>
+                <dt>Город</dt>
+                <dd>Уфа, Россия</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Навыки ===== -->
+    <section class="section section--tinted" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker"><span class="section-num">02</span> Навыки</p>
+          <h2 class="section-title" id="skills-title">Инструменты, с которыми я работаю</h2>
+          <p class="section-lead">
+            Набор технологий, которые я уже применял в учебных проектах и при настройке
+            собственной инфраструктуры.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="7" rx="2"/>
+                <rect x="3" y="13" width="18" height="7" rx="2"/>
+                <path d="M7 7.5h.01M7 16.5h.01"/>
+              </svg>
+            </div>
+            <h3>DevOps и инфраструктура</h3>
+            <ul class="skill-list">
+              <li><strong>CI/CD</strong><span>GitHub Actions: сборка, тесты и деплой</span></li>
+              <li><strong>Docker</strong><span>основы контейнеризации</span></li>
+              <li><strong>Linux / VPS</strong><span>развёртывание и администрирование сервера</span></li>
+              <li><strong>Сетевые протоколы</strong><span>настройка VLESS / Reality</span></li>
+              <li><strong>Деплой iOS</strong><span>TestFlight через облачные macOS-раннеры</span></li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon skill-icon--blue" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/>
+              </svg>
+            </div>
+            <h3>Разработка</h3>
+            <ul class="skill-list">
+              <li><strong>Flutter / Dart</strong><span>кроссплатформенные мобильные приложения</span></li>
+              <li><strong>HTML / CSS</strong><span>семантическая и адаптивная вёрстка</span></li>
+              <li><strong>Git</strong><span>ветвление и совместная работа над кодом</span></li>
+              <li><strong>Основы React / Vite</strong><span>учебные веб-приложения</span></li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon skill-icon--amber" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/>
+              </svg>
+            </div>
+            <h3>Инструменты и практики</h3>
+            <ul class="skill-list">
+              <li><strong>ИИ-ассистенты</strong><span>Cursor, ZCode для ускорения разработки</span></li>
+              <li><strong>Командная строка</strong><span>уверенная работа в CLI</span></li>
+              <li><strong>Администрирование VPS</strong><span>настройка сервисов и окружения</span></li>
+              <li><strong>Автоматизация</strong><span>избавление от рутины через скрипты и пайплайны</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Проекты ===== -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker"><span class="section-num">03</span> Проекты</p>
+          <h2 class="section-title" id="projects-title">Избранные проекты</h2>
+          <p class="section-lead">
+            То, что уже сделано: от инфраструктуры и автоматизации до опубликованных приложений.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-badge">CI/CD · Flutter</span>
+              <span class="project-year">2024 — 2025</span>
+            </div>
+            <h3>Автодеплой iOS-приложения в TestFlight</h3>
+            <p>
+              Спроектировал и реализовал полностью автоматизированный пайплайн сборки
+              Flutter-приложения для iOS через GitHub Actions с облачными macOS-раннерами.
+              Ключевой результат — деплой в TestFlight без физического Mac.
+            </p>
+            <ul class="project-tags" aria-label="Технологии проекта">
+              <li>GitHub Actions</li>
+              <li>Flutter</li>
+              <li>macOS runner</li>
+              <li>TestFlight</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-badge">Linux · Сети</span>
+              <span class="project-year">2024</span>
+            </div>
+            <h3>Инфраструктура VPS и сетевые протоколы</h3>
+            <p>
+              Развернул и настроил VPS-сервер на базе Linux для хостинга проектов и сервисов.
+              Поднял и настроил сетевые протоколы VLESS / Reality, чтобы обеспечить стабильный
+              доступ к размещённым сервисам.
+            </p>
+            <ul class="project-tags" aria-label="Технологии проекта">
+              <li>Linux</li>
+              <li>VPS</li>
+              <li>VLESS / Reality</li>
+              <li>CLI</li>
+            </ul>
+          </article>
+
+          <article class="project-card project-card--featured">
+            <div class="project-top">
+              <span class="project-badge project-badge--blue">Web · React</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Онлайн-тесты</h3>
+            <p>
+              Учебный веб-проект с онлайн-тестами, собранный на React + Vite и опубликованный
+              на GitHub Pages. Исходный код открыт — с ним можно ознакомиться в репозитории.
+            </p>
+            <ul class="project-tags" aria-label="Технологии проекта">
+              <li>React</li>
+              <li>Vite</li>
+              <li>GitHub Pages</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://satanasalad.github.io/react-tests/" target="_blank" rel="noopener noreferrer">
+                Открыть сайт
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+                <span class="visually-hidden">«Онлайн-тесты» (откроется в новой вкладке)</span>
+              </a>
+              <a href="https://github.com/satanasalad/react-tests" target="_blank" rel="noopener noreferrer">
+                Исходный код
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+                <span class="visually-hidden">на GitHub (откроется в новой вкладке)</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Контакты ===== -->
+    <section class="section section--contacts" id="contacts" aria-labelledby="contacts-title">
+      <div class="container">
+        <div class="contacts-panel">
+          <div class="section-head">
+            <p class="section-kicker"><span class="section-num">04</span> Контакты</p>
+            <h2 class="section-title" id="contacts-title">Давайте знакомиться</h2>
+            <p class="section-lead">
+              Открыт к стажировкам и интересным учебным проектам в DevOps. Быстрее всего
+              отвечу в Telegram — пишите, буду рад обсудить задачи и возможности.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <a class="contact-card contact-card--tg" href="https://t.me/persikogg" target="_blank" rel="noopener noreferrer">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m22 2-7 20-4-9-9-4 20-7z"/>
+                  <path d="M22 2 11 13"/>
+                </svg>
+              </span>
+              <span class="contact-label">Telegram · мессенджер</span>
+              <span class="contact-value">@persikogg</span>
+              <span class="contact-note">
+                Написать сообщение
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+                <span class="visually-hidden">(откроется в новой вкладке)</span>
+              </span>
+            </a>
+
+            <a class="contact-card" href="https://github.com/satanasalad" target="_blank" rel="noopener noreferrer">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12.02c0 5.09 3.29 9.4 7.86 10.93.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .3.21.67.8.55A11.53 11.53 0 0 0 23.5 12.02C23.5 5.65 18.35.5 12 .5Z"/>
+                </svg>
+              </span>
+              <span class="contact-label">GitHub · код и проекты</span>
+              <span class="contact-value">satanasalad</span>
+              <span class="contact-note">
+                Открыть профиль
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7M7 7h10v10"/>
+                </svg>
+                <span class="visually-hidden">(откроется в новой вкладке)</span>
+              </span>
+            </a>
+
+            <div class="contact-card contact-card--static">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </span>
+              <span class="contact-label">Локация</span>
+              <span class="contact-value">Уфа, Россия</span>
+              <span class="contact-note">Часовой пояс UTC+5 · удалённый формат приветствуется</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Хатмиев Радмир</p>
+      <p class="footer-note">Свёрстано на чистом HTML и CSS · Опубликовано на GitHub Pages</p>
+      <a class="to-top" href="#home">
+        Наверх
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 19V5M5 12l7-7 7 7"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+</body>
+</html>
