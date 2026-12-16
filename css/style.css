@@ -383,7 +383,7 @@ h3 {
 .practice-layout {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(320px, 360px);
-  gap: clamp(2rem, 4vw, 3.5rem);
+  gap: clamp(2.25rem, 4vw, 4rem);
   align-items: start;
 }
 
@@ -452,7 +452,7 @@ h3 {
 .exp-item {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: clamp(1.75rem, 4vw, 3.5rem);
+  gap: clamp(2rem, 3.5vw, 4rem);
   align-items: center;
   padding: 2.75rem 0;
   border-top: 1px solid var(--line);
@@ -685,6 +685,27 @@ h3 {
 
 /* ---------- Адаптивность ---------- */
 
+@media (max-width: 1100px) {
+  .section-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .section-side,
+  .footer-side {
+    position: static;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.4rem 1rem;
+  }
+
+  .section-note {
+    margin-top: 0;
+  }
+}
+
 @media (max-width: 980px) {
   .hero-grid {
     grid-template-columns: minmax(0, 1fr) minmax(0, 0.62fr);
@@ -705,24 +726,6 @@ h3 {
     max-width: 480px;
   }
 
-  .section-grid,
-  .footer-grid {
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
-  }
-
-  .section-side {
-    position: static;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: 0.4rem 1rem;
-  }
-
-  .section-note {
-    margin-top: 0;
-  }
-
   .practice-layout {
     grid-template-columns: 1fr;
   }
@@ -733,18 +736,20 @@ h3 {
   }
 }
 
-@media (max-width: 720px) {
+@media (max-width: 800px) {
   .exp-item,
   .exp-item:nth-child(even) {
     grid-template-columns: 1fr;
-    gap: 1.4rem;
+    gap: 1.75rem;
     padding: 2.1rem 0;
   }
 
   .exp-item:nth-child(even) .exp-figure {
     order: 0;
   }
+}
 
+@media (max-width: 720px) {
   .approach-list {
     grid-template-columns: 1fr;
   }
