@@ -1,0 +1,55 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750">
+  <rect width="600" height="750" fill="#171512"/>
+
+  <!-- rack -->
+  <rect x="96" y="58" width="408" height="634" rx="4" fill="none" stroke="#4b463d" stroke-width="1.5"/>
+
+  <!-- rack units -->
+  <g fill="none" stroke="#665f52" stroke-width="2">
+    <rect x="122" y="100" width="356" height="82" rx="3"/>
+    <rect x="122" y="202" width="356" height="64" rx="3"/>
+    <rect x="122" y="286" width="356" height="92" rx="3"/>
+    <rect x="122" y="398" width="356" height="58" rx="3"/>
+    <rect x="122" y="476" width="356" height="92" rx="3"/>
+    <rect x="122" y="588" width="356" height="64" rx="3"/>
+  </g>
+
+  <!-- vents -->
+  <g stroke="#443f38" stroke-width="4" stroke-linecap="round">
+    <path d="M150 124h74M150 136h74M150 148h48"/>
+    <path d="M150 226h58M150 238h58"/>
+    <path d="M150 314h92M150 326h92M150 338h64"/>
+    <path d="M150 420h72M150 432h72"/>
+    <path d="M150 504h86M150 516h86M150 528h52"/>
+    <path d="M150 612h64M150 624h64"/>
+  </g>
+
+  <!-- status lights -->
+  <g>
+    <circle cx="438" cy="126" r="4" fill="#d8c9a8"/>
+    <circle cx="438" cy="144" r="3" fill="#6f6859"/>
+    <circle cx="438" cy="232" r="4" fill="#6b6458"/>
+    <circle cx="438" cy="322" r="4" fill="#d8c9a8"/>
+    <circle cx="438" cy="344" r="3" fill="#6f6859"/>
+    <circle cx="438" cy="426" r="4" fill="#6b6458"/>
+    <circle cx="438" cy="512" r="4" fill="#d8c9a8"/>
+    <circle cx="438" cy="534" r="3" fill="#6f6859"/>
+    <circle cx="438" cy="616" r="4" fill="#6b6458"/>
+  </g>
+
+  <!-- patch cables -->
+  <g fill="none" stroke="#8d8372" stroke-width="2" stroke-linecap="round">
+    <path d="M478 124 C 546 124, 552 188, 506 214 S 470 312, 536 344"/>
+    <path d="M478 168 C 560 168, 560 260, 512 286 S 478 398, 548 430"/>
+    <path d="M478 334 C 536 334, 528 392, 502 410 S 488 492, 540 520"/>
+    <path d="M478 528 C 552 528, 548 582, 510 606 S 498 664, 546 686"/>
+  </g>
+
+  <!-- cable ends -->
+  <g fill="#d8c9a8">
+    <circle cx="536" cy="344" r="3"/>
+    <circle cx="548" cy="430" r="3"/>
+    <circle cx="540" cy="520" r="3"/>
+    <circle cx="546" cy="686" r="3"/>
+  </g>
+</svg>

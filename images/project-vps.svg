@@ -1,0 +1,44 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#171512"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="60" y="92" fill="#948d80" font-size="14" letter-spacing="1.5">КЛИЕНТ</text>
+    <text x="620" y="92" fill="#948d80" font-size="14" letter-spacing="1.5">СЕРВИСЫ</text>
+  </g>
+
+  <g fill="none" stroke="#665f52" stroke-width="1.5">
+    <circle cx="118" cy="250" r="34"/>
+    <rect x="324" y="164" width="152" height="172" rx="4"/>
+  </g>
+
+  <g fill="#d8c9a8">
+    <circle cx="118" cy="250" r="4"/>
+  </g>
+
+  <text x="118" y="255" fill="#ded8cc" font-family="Segoe UI, Arial, sans-serif" font-size="14" text-anchor="middle">вы</text>
+
+  <g stroke="#8d8372" stroke-width="1.5" fill="none">
+    <line x1="152" y1="250" x2="324" y2="250" stroke-dasharray="5 7"/>
+    <line x1="476" y1="250" x2="620" y2="250" stroke-dasharray="5 7"/>
+    <line x1="324" y1="204" x2="292" y2="204"/>
+    <line x1="324" y1="296" x2="292" y2="296"/>
+  </g>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="238" y="234" fill="#a9a297" font-size="13" text-anchor="middle">vless / reality</text>
+    <text x="400" y="230" fill="#ded8cc" font-size="26" text-anchor="middle">VPS</text>
+    <text x="400" y="258" fill="#948d80" font-size="14" text-anchor="middle">linux</text>
+    <text x="400" y="282" fill="#948d80" font-size="14" text-anchor="middle">ssh · cli</text>
+
+    <text x="638" y="244" fill="#ded8cc" font-size="17">web</text>
+    <text x="638" y="272" fill="#ded8cc" font-size="17">proxy</text>
+    <text x="638" y="300" fill="#948d80" font-size="13">доступность</text>
+
+    <text x="400" y="382" fill="#948d80" font-size="13" text-anchor="middle">постоянная работа · логи · конфигурация</text>
+  </g>
+
+  <g fill="#8d8372">
+    <circle cx="638" cy="238" r="3"/>
+    <circle cx="638" cy="266" r="3"/>
+  </g>
+</svg>

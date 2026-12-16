@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Радмир Хатмиев — студент 4 курса и начинающий DevOps-инженер. Linux, сети, CI/CD.">
-  <meta name="theme-color" content="#0b0b0a">
+  <meta name="theme-color" content="#0d0c0a">
   <meta name="color-scheme" content="dark">
   <title>Радмир Хатмиев — DevOps</title>
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
@@ -40,8 +40,9 @@
           <p class="hero-role">Студент 4 курса · DevOps</p>
           <p class="hero-lead">
             Настраиваю Linux-серверы, собираю CI/CD-пайплайны и разбираюсь
-            в сетевых протоколах. Ищу стажировку, где смогу работать
-            с реальной инфраструктурой.
+            в сетевых протоколах. Мне интересно, как отдельные сервисы складываются
+            в устойчивую систему — от коммита до работающего приложения. Ищу стажировку
+            в DevOps, где смогу делать это на реальных задачах.
           </p>
           <ul class="hero-links">
             <li><a href="#practice">Смотреть практику<span class="arrow" aria-hidden="true">↓</span></a></li>
@@ -49,118 +50,185 @@
           </ul>
         </div>
 
-        <dl class="hero-facts">
-          <div>
-            <dt>Учёба</dt>
-            <dd>4 курс · 2023—2027</dd>
-          </div>
-          <div>
-            <dt>Фокус</dt>
-            <dd>Linux, сети, CI/CD</dd>
-          </div>
-          <div>
-            <dt>Город</dt>
-            <dd>Уфа, UTC+5</dd>
-          </div>
-          <div>
-            <dt>Статус</dt>
-            <dd>Открыт к стажировке</dd>
-          </div>
-        </dl>
+        <figure class="hero-figure">
+          <img src="images/hero-server.svg" alt="Графическая иллюстрация серверной стойки с коммутационными кабелями" width="600" height="750">
+          <figcaption>Linux · VPS · сети</figcaption>
+        </figure>
       </div>
     </section>
 
     <section class="section" id="now" aria-labelledby="now-title">
       <div class="wrap section-grid">
-        <p class="section-label" aria-hidden="true">01</p>
-        <div class="section-body">
+        <div class="section-side">
           <h2 id="now-title">Сейчас</h2>
+          <p class="section-note">учёба и направление</p>
+        </div>
+        <div class="section-body">
           <div class="prose">
             <p>
               Учусь на четвёртом курсе колледжа по направлению «Компьютерные системы
-              и программирование», выпуск — в 2027 году. Больше всего меня занимает
-              инфраструктура: как код превращается в работающий сервис, где ломается
-              деплой и как сделать так, чтобы всё повторялось без ручной работы.
+              и программирование», выпуск — в 2027 году. Параллельно разбираюсь
+              с инфраструктурой: установкой и настройкой Linux, работой сервисов и сетью.
             </p>
             <p>
-              На практике разбираюсь с Linux, сетями и CI/CD, а учебные проекты стараюсь
-              доводить до состояния, которое можно показать и переиспользовать. Сейчас ищу
-              стажировку в DevOps, где можно работать с реальной инфраструктурой и учиться
-              у команды.
+              Начинал с собственного VPS: поднимал сервер, настраивал доступ и сетевые
+              протоколы, учился читать логи и искать причины ошибок. Постепенно перешёл
+              к автоматизации — захотелось, чтобы сборка и доставка приложений занимали
+              минуты и не зависели от ручных действий.
+            </p>
+            <p>
+              Сейчас мне интереснее всего CI/CD и эксплуатация сервисов. Ищу команду,
+              где смогу работать с реальной инфраструктурой, перенимать практики
+              и брать больше ответственности.
             </p>
           </div>
-        </div>
-      </div>
-    </section>
 
-    <section class="section" id="practice" aria-labelledby="practice-title">
-      <div class="wrap section-grid">
-        <p class="section-label" aria-hidden="true">02</p>
-        <div class="section-body">
-          <h2 id="practice-title">Практика</h2>
-          <p class="section-lead">
-            Не коллекция технологий, а то, что уже использовал в задачах.
-          </p>
-
-          <dl class="practice-list">
+          <dl class="quick-facts">
             <div>
-              <dt>Сборка</dt>
-              <dd>GitHub Actions · CI/CD · деплой в TestFlight</dd>
+              <dt>Учёба</dt>
+              <dd>4 курс · 2023—2027</dd>
             </div>
             <div>
-              <dt>Среда</dt>
-              <dd>Linux · VPS · Docker — основы</dd>
+              <dt>Город</dt>
+              <dd>Уфа · UTC+5</dd>
             </div>
             <div>
-              <dt>Сеть</dt>
-              <dd>VLESS / Reality · диагностика подключений</dd>
-            </div>
-            <div>
-              <dt>Код</dt>
-              <dd>Git · HTML / CSS · Dart · React / Vite — основы</dd>
+              <dt>Статус</dt>
+              <dd>Открыт к стажировке</dd>
             </div>
           </dl>
         </div>
       </div>
     </section>
 
+    <section class="section" id="practice" aria-labelledby="practice-title">
+      <div class="wrap section-grid">
+        <div class="section-side">
+          <h2 id="practice-title">Практика</h2>
+          <p class="section-note">инструменты в работе</p>
+        </div>
+        <div class="section-body">
+          <p class="section-lead">
+            Расположил умения по пути от кода до работающего сервиса. В каждом блоке —
+            только то, что уже использовал в учебных или личных задачах.
+          </p>
+
+          <div class="practice-layout">
+            <dl class="practice-list">
+              <div>
+                <dt>Сборка и доставка</dt>
+                <dd>
+                  <p>
+                    GitHub Actions, CI/CD и деплой мобильного приложения в TestFlight.
+                    Настраивал пайплайны, которые запускаются по push, собирают проект
+                    и доставляют результат без ручных шагов.
+                  </p>
+                  <p class="tags">GitHub Actions · CI/CD · TestFlight</p>
+                </dd>
+              </div>
+              <div>
+                <dt>Серверы</dt>
+                <dd>
+                  <p>
+                    Linux на VPS: установка и настройка сервисов, SSH и командная строка.
+                    Стараюсь, чтобы конфигурацию можно было повторить по инструкции,
+                    а не вспоминать вручную.
+                  </p>
+                  <p class="tags">Linux · VPS · SSH</p>
+                </dd>
+              </div>
+              <div>
+                <dt>Сеть</dt>
+                <dd>
+                  <p>
+                    VLESS / Reality, диагностика подключений и проверка доступности.
+                    Когда сервис недоступен, смотрю логи и сетевые утилиты, чтобы найти
+                    причину, а не просто перезапустить всё подряд.
+                  </p>
+                  <p class="tags">VLESS / Reality · диагностика</p>
+                </dd>
+              </div>
+              <div>
+                <dt>Код и Git</dt>
+                <dd>
+                  <p>
+                    Git для веток и совместной работы, HTML/CSS для вёрстки, Dart
+                    и основы React / Vite для учебных приложений. Стараюсь писать так,
+                    чтобы код можно было передать другому человеку.
+                  </p>
+                  <p class="tags">Git · HTML / CSS · Dart · React / Vite</p>
+                </dd>
+              </div>
+            </dl>
+
+            <figure class="diagram">
+              <img src="images/practice-flow.svg" alt="Схема пути от кода через Git и GitHub Actions к Linux-серверу и сети" width="480" height="640" loading="lazy">
+              <figcaption>путь от коммита до работающего сервиса</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section" id="experience" aria-labelledby="experience-title">
       <div class="wrap section-grid">
-        <p class="section-label" aria-hidden="true">03</p>
-        <div class="section-body">
+        <div class="section-side">
           <h2 id="experience-title">Опыт</h2>
+          <p class="section-note">задачи и результат</p>
+        </div>
+        <div class="section-body">
+          <p class="section-lead">
+            Задачи, в которых пришлось разбираться с инфраструктурой и доводить решение
+            до рабочего состояния.
+          </p>
 
-          <ol class="experience-list">
-            <li>
-              <p class="exp-year">2024</p>
-              <div class="exp-body">
+          <div class="experience-list">
+            <article class="exp-item">
+              <div class="exp-text">
+                <p class="exp-year">2024</p>
                 <h3>Личный VPS и сеть</h3>
                 <p>
-                  Поднял Linux-сервер для проектов и сервисов, настроил VLESS / Reality.
-                  Отдельная задача — сделать подключение стабильным и понятным в поддержке.
+                  Поднял Linux-сервер для хостинга проектов и сервисов. Настроил
+                  VLESS / Reality, проверил доступность и устойчивость подключения.
+                  Отдельно разбирался с диагностикой: по логам и сетевым утилитам искал
+                  причины ошибок, а не просто менял настройки.
                 </p>
-                <p class="exp-tags">Linux · VPS · Сети</p>
+                <p class="tags">Linux · VPS · Сети</p>
               </div>
-            </li>
-            <li>
-              <p class="exp-year">2024—2025</p>
-              <div class="exp-body">
+              <figure class="exp-figure">
+                <img src="images/project-vps.svg" alt="Схема: клиент подключается к VPS по VLESS / Reality, на сервере работают веб-сервис и прокси" width="800" height="500" loading="lazy">
+                <figcaption>схема доступа к сервисам через VPS</figcaption>
+              </figure>
+            </article>
+
+            <article class="exp-item">
+              <div class="exp-text">
+                <p class="exp-year">2024—2025</p>
                 <h3>CI/CD для iOS-приложения</h3>
                 <p>
-                  Собрал пайплайн на GitHub Actions: сборка мобильного приложения на Flutter,
-                  облачные macOS-раннеры и доставка в TestFlight без физического Mac.
+                  Собрал пайплайн GitHub Actions для мобильного приложения на Flutter:
+                  установка зависимостей, сборка на облачном macOS-раннере и доставка
+                  в TestFlight. Главный результат — деплой без физического Mac
+                  и повторяемый процесс вместо ручной сборки.
                 </p>
-                <p class="exp-tags">GitHub Actions · iOS · TestFlight</p>
+                <p class="tags">GitHub Actions · iOS · TestFlight</p>
               </div>
-            </li>
-            <li>
-              <p class="exp-year">2026</p>
-              <div class="exp-body">
+              <figure class="exp-figure">
+                <img src="images/project-cicd.svg" alt="Схема CI/CD: git push запускает GitHub Actions, сборка идёт на macOS-раннере, результат доставляется в TestFlight" width="800" height="500" loading="lazy">
+                <figcaption>путь от push до TestFlight</figcaption>
+              </figure>
+            </article>
+
+            <article class="exp-item">
+              <div class="exp-text">
+                <p class="exp-year">2026</p>
                 <h3>Онлайн-тесты</h3>
                 <p>
-                  Учебный веб-проект на React + Vite, опубликованный на GitHub Pages.
+                  Учебный веб-проект на React + Vite: интерфейс для прохождения тестов
+                  и публикация на GitHub Pages. Отвечал за сборку, вёрстку и деплой;
+                  исходный код открыт в репозитории.
                 </p>
-                <p class="exp-tags">React · Vite · GitHub Pages</p>
+                <p class="tags">React · Vite · GitHub Pages</p>
                 <p class="exp-links">
                   <a href="https://satanasalad.github.io/react-tests/" target="_blank" rel="noopener noreferrer">
                     Открыть сайт<span class="arrow" aria-hidden="true">↗</span>
@@ -172,38 +240,56 @@
                   </a>
                 </p>
               </div>
-            </li>
-          </ol>
+              <figure class="exp-figure exp-figure--screen">
+                <img src="images/project-tests.png" alt="Скриншот интерфейса проекта «Онлайн-тесты» со списком тестов" width="1800" height="1200" loading="lazy">
+                <figcaption>интерфейс проекта «Онлайн-тесты»</figcaption>
+              </figure>
+            </article>
+          </div>
         </div>
       </div>
     </section>
 
     <section class="section" id="approach" aria-labelledby="approach-title">
       <div class="wrap section-grid">
-        <p class="section-label" aria-hidden="true">04</p>
-        <div class="section-body">
+        <div class="section-side">
           <h2 id="approach-title">Подход</h2>
+          <p class="section-note">как я работаю</p>
+        </div>
+        <div class="section-body">
+          <p class="section-lead">
+            Несколько принципов, по которым я работаю над задачами.
+          </p>
 
           <ol class="approach-list">
             <li>
-              <h3>Разбираюсь до конца</h3>
+              <h3>Сначала понять, потом менять</h3>
               <p>
-                Если что-то не работает, смотрю логи и воспроизвожу ситуацию,
-                а не меняю настройки наугад.
+                Если сервис не работает, смотрю логи, проверяю конфигурацию
+                и воспроизвожу проблему. Настройки наугад почти всегда добавляют
+                ещё одну ошибку.
               </p>
             </li>
             <li>
-              <h3>Убираю ручную работу</h3>
+              <h3>Повторяемость важнее скорости</h3>
               <p>
-                Настройку, которую приходится повторять, превращаю в инструкцию,
-                скрипт или шаг пайплайна.
+                Настройку, которую приходится делать второй раз, превращаю в инструкцию
+                или шаг пайплайна. Так решение можно передать другому человеку
+                и не потерять по пути.
               </p>
             </li>
             <li>
-              <h3>Проверяю на своём</h3>
+              <h3>Проверять на своём</h3>
               <p>
-                Сначала поднимаю стенд на VPS, потом делаю выводы и переношу решение
-                в проект.
+                Стенд на VPS — самый быстрый способ понять, как технология ведёт себя
+                вне учебника. После проверки переношу решение в проект.
+              </p>
+            </li>
+            <li>
+              <h3>Задавать вопросы</h3>
+              <p>
+                Если чего-то не знаю, разбираюсь в документации и спрашиваю у тех,
+                кто уже проходил этот путь. Это быстрее, чем делать вид, что всё понятно.
               </p>
             </li>
           </ol>
@@ -213,41 +299,44 @@
   </main>
 
   <footer class="site-footer" id="contacts">
-    <div class="wrap">
-      <div class="footer-head">
-        <p class="section-label" aria-hidden="true">05</p>
-        <div>
-          <h2>Контакты</h2>
-          <p class="contact-lead">
-            Открыт к стажировкам и учебным проектам. Быстрее всего отвечу в Telegram.
-          </p>
-        </div>
+    <div class="wrap footer-grid">
+      <div class="footer-side">
+        <h2>Контакты</h2>
+        <p class="section-note">для стажировок и проектов</p>
       </div>
+      <div class="footer-body">
+        <p class="contact-lead">
+          Открыт к стажировкам и учебным проектам в DevOps. Быстрее всего отвечу
+          в Telegram; код и эксперименты — на GitHub.
+        </p>
 
-      <ul class="contact-links">
-        <li>
-          <a href="https://t.me/persikogg" target="_blank" rel="noopener noreferrer">
-            <span class="contact-name">Telegram</span>
-            <span class="contact-handle">@persikogg</span>
-            <span class="arrow" aria-hidden="true">↗</span>
-            <span class="visually-hidden">(откроется в новой вкладке)</span>
-          </a>
-        </li>
-        <li>
-          <a href="https://github.com/satanasalad" target="_blank" rel="noopener noreferrer">
-            <span class="contact-name">GitHub</span>
-            <span class="contact-handle">satanasalad</span>
-            <span class="arrow" aria-hidden="true">↗</span>
-            <span class="visually-hidden">(откроется в новой вкладке)</span>
-          </a>
-        </li>
-      </ul>
+        <ul class="contact-links">
+          <li>
+            <a href="https://t.me/persikogg" target="_blank" rel="noopener noreferrer">
+              <span class="contact-name">Telegram</span>
+              <span class="contact-handle">@persikogg</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+              <span class="visually-hidden">(откроется в новой вкладке)</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/satanasalad" target="_blank" rel="noopener noreferrer">
+              <span class="contact-name">GitHub</span>
+              <span class="contact-handle">satanasalad</span>
+              <span class="arrow" aria-hidden="true">↗</span>
+              <span class="visually-hidden">(откроется в новой вкладке)</span>
+            </a>
+          </li>
+        </ul>
 
-      <div class="footer-bottom">
-        <p>© 2026 Радмир Хатмиев</p>
-        <p>Уфа, Россия · UTC+5</p>
-        <a href="#top">Наверх ↑</a>
+        <p class="footer-place">Уфа, Россия · UTC+5</p>
       </div>
+    </div>
+
+    <div class="wrap footer-bottom">
+      <p>© 2026 Радмир Хатмиев</p>
+      <p>HTML · CSS · GitHub Pages</p>
+      <a href="#top">Наверх ↑</a>
     </div>
   </footer>
 </body>

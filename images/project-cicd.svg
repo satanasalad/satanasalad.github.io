@@ -1,0 +1,41 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#171512"/>
+
+  <line x1="70" y1="250" x2="730" y2="250" stroke="#4b463d" stroke-width="1.5"/>
+
+  <g fill="#8d8372">
+    <circle cx="120" cy="250" r="6"/>
+    <circle cx="310" cy="250" r="6"/>
+    <circle cx="500" cy="250" r="6"/>
+  </g>
+  <circle cx="680" cy="250" r="8" fill="#d8c9a8"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <text x="120" y="202" fill="#ded8cc" font-size="19">git push</text>
+    <text x="120" y="226" fill="#948d80" font-size="13">коммит</text>
+
+    <text x="310" y="202" fill="#ded8cc" font-size="19">github actions</text>
+    <text x="310" y="226" fill="#948d80" font-size="13">workflow</text>
+
+    <text x="500" y="202" fill="#ded8cc" font-size="19">macos runner</text>
+    <text x="500" y="226" fill="#948d80" font-size="13">сборка</text>
+
+    <text x="680" y="202" fill="#ded8cc" font-size="19">testflight</text>
+    <text x="680" y="226" fill="#948d80" font-size="13">доставка</text>
+  </g>
+
+  <g fill="#948d80" font-family="Segoe UI, Arial, sans-serif" font-size="13" text-anchor="middle">
+    <text x="215" y="286">запуск</text>
+    <text x="405" y="286">артефакт</text>
+    <text x="590" y="286">публикация</text>
+  </g>
+
+  <g stroke="#665f52" stroke-width="1">
+    <line x1="70" y1="340" x2="730" y2="340"/>
+  </g>
+
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#948d80" font-size="13">
+    <text x="70" y="374">ручная сборка не нужна</text>
+    <text x="730" y="374" text-anchor="end">повторяемый процесс</text>
+  </g>
+</svg>

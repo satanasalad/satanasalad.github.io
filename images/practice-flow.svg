@@ -1,0 +1,38 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 640">
+  <rect width="480" height="640" fill="#171512"/>
+
+  <line x1="88" y1="88" x2="88" y2="552" stroke="#4b463d" stroke-width="1.5"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="126" y="86" fill="#ded8cc" font-size="21">код</text>
+    <text x="126" y="110" fill="#948d80" font-size="14">локально</text>
+
+    <text x="126" y="196" fill="#ded8cc" font-size="21">git · github</text>
+    <text x="126" y="220" fill="#948d80" font-size="14">ветки и история</text>
+
+    <text x="126" y="316" fill="#ded8cc" font-size="21">github actions</text>
+    <text x="126" y="340" fill="#948d80" font-size="14">сборка и деплой</text>
+
+    <text x="126" y="436" fill="#ded8cc" font-size="21">linux · vps</text>
+    <text x="126" y="460" fill="#948d80" font-size="14">сервисы и процессы</text>
+
+    <text x="126" y="556" fill="#ded8cc" font-size="21">сеть</text>
+    <text x="126" y="580" fill="#948d80" font-size="14">vless / reality</text>
+  </g>
+
+  <g>
+    <circle cx="88" cy="96" r="7" fill="#d8c9a8"/>
+    <circle cx="88" cy="204" r="5" fill="#8d8372"/>
+    <circle cx="88" cy="324" r="5" fill="#8d8372"/>
+    <circle cx="88" cy="444" r="5" fill="#8d8372"/>
+    <circle cx="88" cy="564" r="7" fill="#d8c9a8"/>
+  </g>
+
+  <g stroke="#4b463d" stroke-width="1">
+    <line x1="126" y1="80" x2="420" y2="80"/>
+    <line x1="126" y1="190" x2="420" y2="190"/>
+    <line x1="126" y1="310" x2="420" y2="310"/>
+    <line x1="126" y1="430" x2="420" y2="430"/>
+    <line x1="126" y1="550" x2="420" y2="550"/>
+  </g>
+</svg>
